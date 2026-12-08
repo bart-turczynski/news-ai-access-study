@@ -1,6 +1,6 @@
 # news-ai-access-study
 
-Data behind the results that the paper "What Claude will not fetch" takes from the news-ai-access project: two runs of the `domain_info` endpoint on news sites, and how those sites answered a research bot. The paper, its main run and its other data are in [claude-api-domain-info](https://gitlab.com/bart-turczynski/claude-api-domain-info).
+Data behind the results that the paper "What Claude will not fetch" takes from the news-ai-access project: two runs of the `domain_info` endpoint on news sites, and how those sites answered a research bot. The paper, its main run and its other data are in [claude-api-domain-info-study](https://gitlab.com/bart-turczynski/claude-api-domain-info-study).
 
 ## Reproduce
 
@@ -11,11 +11,11 @@ shasum -a 256 -c SHA256SUMS
 python3 -I reproduce.py --check
 ```
 
-`reproduce.py` recomputes the share of news domains that refused the bot, on the blocklist and not on it. Two scripts in claude-api-domain-info read this repository for the rest: `scripts/snapshot_stability.py` compares the runs, and `study/probe-20261113/news_roots.py` counts refusals by country and subdomain-only listings.
+`reproduce.py` recomputes the share of news domains that refused the bot, on the blocklist and not on it. Two scripts in claude-api-domain-info-study read this repository for the rest: `scripts/snapshot_stability.py` compares the runs, and `study/probe-20261113/news_roots.py` counts refusals by country and subdomain-only listings.
 
 ## Replicate
 
-The endpoint runs were made with the same method as the main run; its code is `R/domaininfo.R` in claude-api-domain-info. Fresh answers are a replication, not a reproduction: the blocklist and the web change, so results may differ.
+The endpoint runs were made with the same method as the main run; its code is `R/domaininfo.R` in claude-api-domain-info-study. Fresh answers are a replication, not a reproduction: the blocklist and the web change, so results may differ.
 
 ## Data
 
