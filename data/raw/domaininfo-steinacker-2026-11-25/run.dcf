@@ -1,0 +1,17 @@
+run_id: domaininfo-steinacker-2026-11-25
+started: 2026-11-25T12:20:40.004Z
+endpoint: https://api.anthropic.com/api/web/domain_info
+user_agent: news-ai-access-study/0.1 (+https://turczynski.pl/bot)
+vantage: vps
+n_names: 8154
+names_sha256: ce47a165eb174cb51c6df91113b03c3edcd091c5c450ea24d2d2d6c2f53c1e9c
+dropped_chain_hosts: 0
+interval_s: 0.4 1
+seed: 20261110
+timeout_s: 20
+retry_after_s: 5 600
+max_consecutive: 5 20
+max_attempts: 3
+retry_base_s: 30
+r_version: R version 4.6.2 (2026-10-29)
+httr2_version: 1.3.0

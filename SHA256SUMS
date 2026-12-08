@@ -1,0 +1,10 @@
+56187b44d56c3e8fa4c80b05e8fe0165cc690725ea42f6f42bd479f76ff7ae10  data/derived/bot-answers.csv
+f4646485c4373cafc8e7a9a6f284268667de0a045fd950a1a5afd5e16e224080  data/derived/frame.csv
+5be290b5bf7f35b33410715530fb31d2b3fc5c1d6d2a20a786100cd787332509  data/raw/domaininfo-2026-11-10.sha256
+fd28ba9089b6346ab82db79e3acf345d5e6168e08e325109322a4e861c57bbe1  data/raw/domaininfo-2026-11-10/answers.tsv
+c7bda17a4790205683e4c2ebc4f246bdc33885fcb16aa369ece4d546ab5d9b25  data/raw/domaininfo-2026-11-10/names.tsv
+675e8a8b489ae14f34812dcf758fccfbb76ae746d4c74ae68fd2b1a634d09e3d  data/raw/domaininfo-2026-11-10/run.dcf
+e3cf0daf48e6ca74a22a3a2e092a7686a3bf46704af0c2d92a7291f737a333ad  data/raw/domaininfo-steinacker-2026-11-25.sha256
+cffba1a49c2ef116f7427dcd4b43340ba9af116f6f12a92a6e09f0a17848b9ed  data/raw/domaininfo-steinacker-2026-11-25/answers.tsv
+ce47a165eb174cb51c6df91113b03c3edcd091c5c450ea24d2d2d6c2f53c1e9c  data/raw/domaininfo-steinacker-2026-11-25/names.tsv
+17731a354f5306241dd7cfd022de694b4adf18197c541281e9f02207ab6e83ea  data/raw/domaininfo-steinacker-2026-11-25/run.dcf
